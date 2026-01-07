@@ -1,0 +1,30 @@
+[
+  {
+    "lineTime": 0.0,
+    "words": [
+      { "time": 0.0, "text": "They" },
+      { "time": 0.4, "text": "say " },
+      { "time": 0.6, "text": "the" },
+      { "time": 1.0, "text": "sun " }
+    ]
+  },
+  {
+    "lineTime": 2.2,
+    "words": [
+      { "time": 2.2, "text": "gonna " },
+      { "time": 2.5, "text": "shine " },
+      { "time": 2.9, "text": "for " },
+      { "time": 3.1, "text": "all" }
+    ]
+  },
+  {
+    "lineTime": 4.8,
+    "words": [
+      { "time": 4.8, "text": "But" },
+      { "time": 5.2, "text": "in " },
+      { "time": 5.8, "text": "some " },
+      { "time": 6.2, "text": "people " },
+      { "time": 6.4, "text": "world" }
+    ]
+  }
+]
